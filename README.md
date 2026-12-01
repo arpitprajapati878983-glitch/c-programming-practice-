@@ -1,3 +1,4 @@
-# c-programming-practice-<img width="480" height="354" alt="CodeMatrixGIF" src="https://github.com/user-attachments/assets/909325f8-d803-4836-ba3e-0ad85e63f130" />
+# c programming practice <img width="450" height="331" alt="CodingJimCarreyGIFbyPERFECTL00P" src="https://github.com/user-attachments/assets/4349b534-22f5-4497-a0b5-0cf51bafcd64" />
+
 
 basic code in c programming .And use in optimize code 
