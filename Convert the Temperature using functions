@@ -1,0 +1,12 @@
+#include <stdlib.h>
+
+double* convertTemperature(double celsius, int* returnSize){
+     double *a =malloc(2 * sizeof(double));
+
+     a[0] = 273.15 + celsius;
+     a[1] = 32.0 + 1.8 * celsius;
+
+     *returnSize = 2;
+     return a;
+}
+    
